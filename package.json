@@ -32,13 +32,9 @@
   },
   "dependencies": {
     "express": "^4.21.2",
-<<<<<<< HEAD
     "http": "^0.0.1-security",
-    "open": "^10.2.0"
-=======
     "open": "^10.1.0",
     "strict-url-sanitise": "^0.0.1"
->>>>>>> 929c97c4a762da0fbd1f5e2cbbc8dca0c5742f65
   },
   "devDependencies": {
     "@modelcontextprotocol/sdk": "https://pkg.pr.new/geelen/typescript-sdk/@modelcontextprotocol/sdk@877f4bf",
